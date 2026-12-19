@@ -1,9 +1,7 @@
-const RELACION_ESCALA = 1.8;
-const DESFASE_FAHRENHEIT = 32;
+const IVA = 0.21;
 
-const convertirCelsiusAFahrenheit = (celsius) => celsius * RELACION_ESCALA + DESFASE_FAHRENHEIT;
+const calcularPrecioConIVA = (precio) => precio + precio * IVA;
 
-console.log(convertirCelsiusAFahrenheit(0));
-console.log(convertirCelsiusAFahrenheit(25));
-console.log(convertirCelsiusAFahrenheit(100));
-console.log(convertirCelsiusAFahrenheit(-40));
+console.log(calcularPrecioConIVA(100));
+console.log(calcularPrecioConIVA(1000));
+console.log(calcularPrecioConIVA(0));

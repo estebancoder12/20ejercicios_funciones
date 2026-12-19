@@ -13,20 +13,7 @@ function estaEnEdadDeJubilarse(edad, genero) {
     return puedeJubilarse;
 }
 
-function iniciar() {
-    const edad = Number(prompt("Ingresá tu edad"));
-    const genero = prompt("Ingresá tu género (F o M)");
-
-    if (estaEnEdadDeJubilarse(edad, genero)) {
-        alert("Estás en edad de jubilarte.");
-    } else {
-        alert("Todavía no estás en edad de jubilarte.");
-    }
-}
-
 console.log(estaEnEdadDeJubilarse(60, "F"));
 console.log(estaEnEdadDeJubilarse(59, "F"));
 console.log(estaEnEdadDeJubilarse(64, "M"));
 console.log(estaEnEdadDeJubilarse(65, "M"));
-
-iniciar();

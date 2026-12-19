@@ -26,22 +26,7 @@ function esPrimo(numero) {
     return contarDivisores(numero) === CANTIDAD_DIVISORES_PRIMO;
 }
 
-function iniciar() {
-    const numero = Number(prompt("Ingresá un número"));
-    let mensaje = "El " + numero + " tiene " + contarDivisores(numero) + " divisores y ";
-
-    if (esPrimo(numero)) {
-        mensaje = mensaje + "es primo.";
-    } else {
-        mensaje = mensaje + "no es primo.";
-    }
-
-    alert(mensaje);
-}
-
 console.log(esPrimo(2));
 console.log(esPrimo(13));
 console.log(esPrimo(12));
 console.log(esPrimo(1));
-
-iniciar();
